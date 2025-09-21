@@ -1,0 +1,5 @@
+{
+  "name": "AI Task Planning Agent",
+  "description": "An AI-powered agent that understands your goals, breaks them down into actionable steps, enriches them with real-time data, and presents them in a clear, day-by-day plan.",
+  "requestFramePermissions": []
+}
